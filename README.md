@@ -40,6 +40,7 @@ The working library is documented in:
 - docs/IOFI-job-library-families-01-08.md
 - docs/IOFI-job-library-logistics-emergency.md
 - docs/IOFI-job-library-engineering-marine-construction-warehouse.md
+- docs/IOFI-job-library-marine-construction-task-profiles.md (detailed supplement for families 13–14)
 
 The static bilingual preview is iofi-preview.html. The isolated foundation engine only checks evidence completeness and non-compensatory gates; it does not calculate weighted scores, medical penalties, exposure limits or final fitness decisions.
 
